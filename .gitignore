@@ -3,4 +3,22 @@ __pycache__/
 *$py.class
 
 .venv/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.h5
+*.pkl
+models/
+checkpoints/
+logs/
+train/
+thisisatestmodel.zip
+runs/
+results/
+*.mp4
+*.gif
+recordings/
+videos/
 .idea/
+.DS_Store
+Thumbs.db
